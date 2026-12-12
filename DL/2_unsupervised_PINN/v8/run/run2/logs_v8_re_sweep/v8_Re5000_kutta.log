@@ -1,0 +1,47 @@
+Device: cuda
+Outdir: runs_v8_re_sweep_Re5000_kutta
+Normal check: ok=True, plus_out=1.000, minus_in=0.999
+Data: False, w_data=0.0
+Corrected Kutta: w_kutta=1.0, w_tangent=1.0
+[      1/8000] loss=4.869e+01 pde=1.06e+01 near=1.41e+01 data=0.00e+00 kutta=1.14e-01 wall=1.55e-01 CLdiag=+9.851e-02 cf=0.00 time=0.8s
+[    250/8000] loss=1.136e+00 pde=1.63e-01 near=3.97e-03 data=0.00e+00 kutta=6.71e-03 wall=4.48e-04 CLdiag=+8.066e-04 cf=0.83 time=27.9s
+[    500/8000] loss=8.031e-01 pde=9.54e-02 near=4.33e-03 data=0.00e+00 kutta=4.02e-03 wall=3.38e-04 CLdiag=-1.387e-03 cf=1.00 time=54.8s
+[    750/8000] loss=5.876e-01 pde=8.85e-02 near=1.13e-03 data=0.00e+00 kutta=1.51e-03 wall=7.73e-04 CLdiag=-6.574e-04 cf=1.00 time=82.0s
+[   1000/8000] loss=3.763e-01 pde=8.07e-02 near=3.68e-03 data=0.00e+00 kutta=7.45e-04 wall=4.81e-04 CLdiag=+2.148e-04 cf=1.00 time=109.1s
+[   1250/8000] loss=3.518e-01 pde=8.20e-02 near=3.93e-04 data=0.00e+00 kutta=9.63e-04 wall=1.30e-03 CLdiag=+1.074e-04 cf=1.00 time=136.2s
+[   1500/8000] loss=2.736e-01 pde=6.76e-02 near=4.79e-04 data=0.00e+00 kutta=4.79e-04 wall=5.67e-04 CLdiag=-7.393e-05 cf=1.00 time=163.3s
+[   1750/8000] loss=2.333e-01 pde=6.16e-02 near=1.62e-03 data=0.00e+00 kutta=6.11e-04 wall=3.39e-04 CLdiag=+3.043e-04 cf=1.00 time=190.5s
+[   2000/8000] loss=2.556e-01 pde=5.50e-02 near=2.19e-03 data=0.00e+00 kutta=7.38e-04 wall=3.54e-04 CLdiag=+1.097e-04 cf=1.00 time=217.7s
+[   2250/8000] loss=1.954e-01 pde=4.75e-02 near=2.75e-04 data=0.00e+00 kutta=1.09e-03 wall=7.07e-04 CLdiag=+2.090e-04 cf=1.00 time=244.9s
+[   2500/8000] loss=1.504e-01 pde=4.69e-02 near=4.51e-04 data=0.00e+00 kutta=1.10e-03 wall=1.26e-04 CLdiag=+6.984e-05 cf=1.00 time=272.1s
+[   2750/8000] loss=1.607e-01 pde=4.38e-02 near=1.26e-03 data=0.00e+00 kutta=5.16e-04 wall=3.50e-04 CLdiag=+2.164e-04 cf=1.00 time=299.2s
+[   3000/8000] loss=1.517e-01 pde=4.09e-02 near=1.15e-03 data=0.00e+00 kutta=5.57e-04 wall=2.53e-04 CLdiag=-2.597e-04 cf=1.00 time=326.2s
+[   3250/8000] loss=1.211e-01 pde=3.52e-02 near=2.30e-04 data=0.00e+00 kutta=3.52e-04 wall=1.28e-05 CLdiag=-3.218e-04 cf=1.00 time=353.3s
+[   3500/8000] loss=1.230e-01 pde=3.42e-02 near=5.15e-04 data=0.00e+00 kutta=6.38e-04 wall=3.87e-04 CLdiag=+1.036e-04 cf=1.00 time=380.4s
+[   3750/8000] loss=1.185e-01 pde=3.02e-02 near=6.56e-04 data=0.00e+00 kutta=5.95e-04 wall=3.99e-04 CLdiag=+2.667e-04 cf=1.00 time=407.6s
+[   4000/8000] loss=9.902e-02 pde=2.59e-02 near=6.60e-04 data=0.00e+00 kutta=4.58e-04 wall=2.02e-04 CLdiag=+3.350e-05 cf=1.00 time=434.7s
+[   4250/8000] loss=9.572e-02 pde=2.84e-02 near=5.98e-04 data=0.00e+00 kutta=4.76e-04 wall=1.71e-04 CLdiag=+1.986e-04 cf=1.00 time=461.8s
+[   4500/8000] loss=1.113e-01 pde=2.92e-02 near=2.76e-04 data=0.00e+00 kutta=4.86e-04 wall=5.16e-04 CLdiag=+6.496e-05 cf=1.00 time=488.9s
+[   4750/8000] loss=9.845e-02 pde=2.31e-02 near=1.75e-04 data=0.00e+00 kutta=6.56e-04 wall=5.26e-04 CLdiag=+2.575e-05 cf=1.00 time=516.0s
+[   5000/8000] loss=9.087e-02 pde=2.69e-02 near=3.14e-04 data=0.00e+00 kutta=4.36e-04 wall=3.30e-04 CLdiag=+2.109e-04 cf=1.00 time=543.2s
+[   5250/8000] loss=7.901e-02 pde=2.30e-02 near=1.18e-04 data=0.00e+00 kutta=4.37e-04 wall=2.71e-04 CLdiag=+2.169e-04 cf=1.00 time=570.4s
+[   5500/8000] loss=7.728e-02 pde=2.06e-02 near=4.10e-04 data=0.00e+00 kutta=3.20e-04 wall=2.19e-04 CLdiag=+1.891e-04 cf=1.00 time=597.5s
+[   5750/8000] loss=7.391e-02 pde=2.22e-02 near=4.16e-04 data=0.00e+00 kutta=3.17e-04 wall=1.65e-04 CLdiag=+4.135e-04 cf=1.00 time=624.6s
+[   6000/8000] loss=6.848e-02 pde=2.05e-02 near=3.31e-04 data=0.00e+00 kutta=3.44e-04 wall=1.37e-04 CLdiag=+2.362e-04 cf=1.00 time=651.8s
+[   6250/8000] loss=5.601e-02 pde=1.95e-02 near=1.22e-04 data=0.00e+00 kutta=2.67e-04 wall=6.53e-06 CLdiag=+6.281e-05 cf=1.00 time=678.9s
+[   6500/8000] loss=6.557e-02 pde=1.90e-02 near=1.25e-04 data=0.00e+00 kutta=1.71e-04 wall=2.89e-04 CLdiag=+4.545e-05 cf=1.00 time=706.1s
+[   6750/8000] loss=6.901e-02 pde=2.04e-02 near=1.56e-03 data=0.00e+00 kutta=3.47e-04 wall=4.98e-05 CLdiag=+8.936e-04 cf=1.00 time=733.2s
+[   7000/8000] loss=5.025e-02 pde=2.16e-02 near=7.84e-05 data=0.00e+00 kutta=5.07e-04 wall=6.27e-06 CLdiag=-6.294e-05 cf=1.00 time=760.3s
+[   7250/8000] loss=5.900e-02 pde=1.98e-02 near=4.58e-04 data=0.00e+00 kutta=1.56e-04 wall=9.00e-06 CLdiag=-6.210e-04 cf=1.00 time=787.4s
+[   7500/8000] loss=6.237e-02 pde=1.64e-02 near=5.58e-04 data=0.00e+00 kutta=3.09e-04 wall=2.30e-04 CLdiag=+4.797e-05 cf=1.00 time=814.4s
+[   7750/8000] loss=5.100e-02 pde=1.68e-02 near=2.57e-04 data=0.00e+00 kutta=1.07e-04 wall=1.31e-04 CLdiag=+2.762e-05 cf=1.00 time=841.4s
+[   8000/8000] loss=4.786e-02 pde=1.56e-02 near=2.26e-04 data=0.00e+00 kutta=2.76e-04 wall=8.00e-05 CLdiag=+4.147e-04 cf=1.00 time=868.7s
+Saved runs_v8_re_sweep_Re5000_kutta/model_adam.pt
+Starting LBFGS...
+[LBFGS     1/100] loss=4.311e-02 data=0.00e+00 kutta=1.07e-04 CLdiag=+9.660e-05
+[LBFGS    25/100] loss=3.957e-02 data=0.00e+00 kutta=1.29e-04 CLdiag=+7.195e-05
+[LBFGS    50/100] loss=4.314e-02 data=0.00e+00 kutta=1.29e-04 CLdiag=+8.132e-05
+[LBFGS    75/100] loss=4.383e-02 data=0.00e+00 kutta=3.79e-05 CLdiag=+7.738e-05
+[LBFGS   100/100] loss=3.938e-02 data=0.00e+00 kutta=2.83e-04 CLdiag=+5.704e-05
+Saved runs_v8_re_sweep_Re5000_kutta/model_final.pt
+Done.
